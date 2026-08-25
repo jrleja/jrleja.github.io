@@ -9,11 +9,47 @@ every session.
 
 ## Status
 
-- **Next session:** 9–10 — rewrite Research. **Read `RESEARCH-BRIEF.md` first**: it
-  holds the theme breakdown from CV.tex, three candidate framings with a
-  recommendation, and the five questions only Joel can answer.
-- **Live site:** **the new generated site is LIVE** as of 2026-08-17
-- **Last updated:** 2026-08-17
+- **Next session:** 11 — Talks & Media (needs the Griffith Observatory details)
+- **Live site:** current, including the Aug 2026 press release
+- **Last updated:** 2026-08-25
+
+**Sessions 9–10 — done. Research is rewritten.** Framing C (three pillars) with the
+methods sentence as the lead and the JWST sentence kept but in the group's voice.
+`content/research/` is now: lead, **Little Red Dots and the Early Universe**, **How
+Galaxies Actually Form Their Stars**, **The Machinery**, **What's Next**, and the old
+thesis narrative compressed into **How I Got Here**. Group members are named throughout.
+`RESEARCH-BRIEF.md` has served its purpose and is deleted.
+
+Text shipped without new figures, deliberately. Front matter now supports
+`figure_wanted:`, which `build.py` prints on every build but never renders — a note that
+cannot trip the TODO publish blocker. Three are outstanding:
+
+- **Little red dots** — the water-absorption result, or a Balmer-break LRD spectrum
+- **Bursty star formation** — from Leja 2020/2022, or Burnham, Wang & Leja 2026
+- **The machinery** — Lishan Shi's movie of neural posterior estimation vs nested sampling
+
+**Session 12 — done.** Added the Aug 2026 *"Hidden stars suggest that distant galaxies are
+more massive than they appear"* (Cheng et al., *Nature Astronomy*, led by Kriek at Leiden)
+with six outlets, and the Sep 2025 *black hole star* release. Every URL was fetched and
+checked. **`phys.org` returns 403 to automated requests** — that is bot-blocking, not a
+dead link, so the Session 15 link check must not treat it as broken.
+
+**A dead link inherited from the old site:** `http://candels.ucolick.org` 301s to
+`arcoiris.ucolick.org`, which does not respond at all. Repointed to the MAST archive page.
+
+### CV — edited, and one thing to decide
+
+`~/Dropbox/CV/CV.tex` gained the Aug 2026 press release, and `CV.pdf` was recompiled (9
+pages) and copied to `files/CV.pdf`. Backups of both are in the session scratchpad.
+
+**`\end{document}` is on line 442; the Co-Author list starts on line 444.** All 92
+co-author papers sit after the end of the document and have never appeared in the
+compiled PDF. The Cheng et al. entry was added in the right place in the source but is
+inert until that changes. This may well be deliberate — the list would add many pages —
+but it means the CV's "230 publications" claim is not backed by anything visible in it.
+
+Joel has offered an enumerated list of everything since the last CV update; the Co-Author
+section is marked `% LAST UPDATED JAN 2024`, so that gap is about two and a half years.
 
 **Session 6 — done.** Metadata and an accessibility pass.
 

@@ -13,6 +13,43 @@
 # Session 12 adds 2024–2026 coverage, starting with the 2025 PSU/Max Planck release
 # "Mysterious red dots in early universe may be black hole star atmospheres".
 
+- date: Aug 2026
+  title: Hidden stars suggest that distant galaxies are more massive than they appear
+  url: https://www.psu.edu/news/research/story/hidden-stars-suggest-distant-galaxies-are-more-massive-they-appear
+  outlet: PSU/Leiden Release
+  coverage:
+    - name: Space.com
+      url: https://www.space.com/astronomy/galaxies/james-webb-space-telescope-finds-hidden-stars-among-the-universes-most-ancient-galaxies
+    - name: Science Daily
+      url: https://www.sciencedaily.com/releases/2026/08/260822015141.htm
+    - name: Universe Today
+      url: https://www.universetoday.com/articles/whoa-the-jwsts-ancient-galaxies-are-much-more-massive-than-thought
+    - name: Astronomy Now
+      url: https://astronomynow.com/2026/08/24/jwsts-impossible-early-galaxies-may-be-even-more-massive-than-we-thought/
+    - name: The Debrief
+      url: https://thedebrief.org/james-webb-space-telescope-discovery-reveals-hidden-stars-massively-expanding-early-galaxies/
+    - name: Phys.org
+      url: https://phys.org/news/2026-08-hidden-stars-distant-galaxies-massive.html
+  body: >-
+    Cheng et al., [*Nature Astronomy*](https://www.nature.com/articles/s41550-026-02932-4),
+    led by Mariska Kriek at Leiden: a bottom-heavy initial mass function hides enough
+    low-mass stars to make the earliest massive galaxies three to four times heavier
+    than they look.
+
+- date: Sep 2025
+  title: "Mysterious 'red dots' in early universe may be 'black hole star' atmospheres"
+  url: https://www.psu.edu/news/research/story/mysterious-red-dots-early-universe-may-be-black-hole-star-atmospheres
+  outlet: PSU/Max Planck Release
+  coverage:
+    - name: Phys.org
+      url: https://phys.org/news/2025-09-mysterious-red-dots-early-universe.html
+    - name: Universe Magazine
+      url: https://universemagazine.com/en/mysterious-red-dots-in-the-early-universe-may-be-black-hole-stars-atmospheres/
+  body: >-
+    de Graaff et al., *Astronomy & Astrophysics*: the little red dots may not be
+    galaxies at all, but dense envelopes of cool gas around a feeding supermassive
+    black hole &mdash; a *black hole star*.
+
 - date: June 2024
   title: Little red dots in early universe baffle scientists
   url: https://www.psu.edu/news/research/story/tiny-bright-objects-discovered-dawn-universe-baffle-scientists

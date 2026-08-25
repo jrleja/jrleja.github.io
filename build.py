@@ -230,6 +230,19 @@ def main():
         f"({len(html):,} bytes, {len(sections)} sections, {n_entries} entries)"
     )
 
+    # Figures still wanted, recorded as `figure_wanted:` in a content file's front
+    # matter. Not rendered -- it is a note to ourselves, so it must not use the word
+    # TODO, which is a hard publish blocker below.
+    wanted = []
+    for path in sorted(CONTENT.rglob("*.md")):
+        meta, _ = split_front_matter(path)
+        if meta.get("figure_wanted"):
+            wanted.append(f"{path.relative_to(CONTENT)}: {meta['figure_wanted']}")
+    if wanted:
+        print("figures still wanted:")
+        for w in wanted:
+            print(f"  - {w}")
+
     # Placeholder text must never reach the published page.
     if "TODO" in html:
         todos = [
