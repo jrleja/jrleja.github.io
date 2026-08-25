@@ -2,6 +2,7 @@
 name: Olivia Curtis
 role: Penn State postdoctoral fellow
 years: 2026–
+photo: images/olivia_curtis.jpg
 order: 25
 ---
 
