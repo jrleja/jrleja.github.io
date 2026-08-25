@@ -11,4 +11,4 @@ distributions look like rather than the individual draws.
 
 That is the direction the group is heading — inference fast enough to run on everything, and
 statistical models designed for populations from the outset rather than retrofitted onto
-stacks of individual fits.
+stacks of individual fits. The future is bright, and near!

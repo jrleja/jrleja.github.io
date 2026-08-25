@@ -47,8 +47,8 @@
 						<li><a href="#intro" class="active">Intro</a></li>
 						<li><a href="#press">Press</a></li>
 						<li><a href="#group">Leja Group</a></li>
-						<li><a href="#outreach">Outreach</a></li>
 						<li><a href="#research">Research</a></li>
+						<li><a href="#outreach">Outreach</a></li>
 						<li><a href="#publications">Publications</a></li>
 						<li><a href="#contact">Contact</a></li>
 					</ul>
@@ -114,7 +114,7 @@ following a similar document from my postdoctoral mentor, Charlie Conroy.</p>			
 <ul class="press">
 	<li>
 		<b>Aug 2026</b>
-<a href="https://www.psu.edu/news/research/story/hidden-stars-suggest-distant-galaxies-are-more-massive-they-appear">Hidden stars suggest that distant galaxies are more massive than they appear</a>, PSU/Leiden Release		(<a href="https://www.space.com/astronomy/galaxies/james-webb-space-telescope-finds-hidden-stars-among-the-universes-most-ancient-galaxies">Space.com</a>, <a href="https://www.sciencedaily.com/releases/2026/08/260822015141.htm">Science Daily</a>, <a href="https://www.universetoday.com/articles/whoa-the-jwsts-ancient-galaxies-are-much-more-massive-than-thought">Universe Today</a>, <a href="https://astronomynow.com/2026/08/24/jwsts-impossible-early-galaxies-may-be-even-more-massive-than-we-thought/">Astronomy Now</a>, <a href="https://thedebrief.org/james-webb-space-telescope-discovery-reveals-hidden-stars-massively-expanding-early-galaxies/">The Debrief</a>, <a href="https://phys.org/news/2026-08-hidden-stars-distant-galaxies-massive.html">Phys.org</a>)
+<a href="https://www.psu.edu/news/research/story/hidden-stars-suggest-distant-galaxies-are-more-massive-they-appear">Hidden stars suggest that distant galaxies are more massive than they appear</a>, PSU/Leiden Release		(<a href="https://www.sciencedaily.com/releases/2026/08/260822015141.htm">Science Daily</a>, <a href="https://www.space.com/astronomy/galaxies/james-webb-space-telescope-finds-hidden-stars-among-the-universes-most-ancient-galaxies">Space.com</a>, <a href="https://www.universetoday.com/articles/whoa-the-jwsts-ancient-galaxies-are-much-more-massive-than-thought">Universe Today</a>, <a href="https://astronomynow.com/2026/08/24/jwsts-impossible-early-galaxies-may-be-even-more-massive-than-we-thought/">Astronomy Now</a>, <a href="https://thedebrief.org/james-webb-space-telescope-discovery-reveals-hidden-stars-massively-expanding-early-galaxies/">The Debrief</a>, <a href="https://phys.org/news/2026-08-hidden-stars-distant-galaxies-massive.html">Phys.org</a>)
 <p>Cheng et al., <a href="https://www.nature.com/articles/s41550-026-02932-4"><em>Nature Astronomy</em></a>, led by Mariska Kriek at Leiden: a bottom-heavy initial mass function hides enough low-mass stars to make the earliest massive galaxies three to four times heavier than they look.</p>	</li>
 	<li>
 		<b>Sep 2025</b>
@@ -175,6 +175,13 @@ following a similar document from my postdoctoral mentor, Charlie Conroy.</p>			
 <a href="https://jakobhelton.github.io/">			<img src="images/jakob_helton.jpeg" alt="Photo of Jakob Helton">
 </a>		</div>
 		<h4><b>Jakob Helton, Evolving Universe Postdoctoral Fellow</b> aiming to understand physical conditions in the most distant galaxies in the early universe, such as JADES-z14.</h4>
+	</article>
+	<article class="person">
+		<div class="image-wrap">
+			<img src="images/placeholder-person.svg" alt="Photo of Olivia Curtis">
+		</div>
+		<h4><b>Olivia Curtis, Penn State postdoctoral fellow</b> searching for technosignatures on stellar and extragalactic scales, and studying the
+large-scale structure of the universe.</h4>
 	</article>
 	<article class="person">
 		<div class="image-wrap">
@@ -246,6 +253,114 @@ following a similar document from my postdoctoral mentor, Charlie Conroy.</p>			
 </ul>
 						</div>
 					</section>
+					<section id="research" aria-labelledby="research-heading">
+						<div class="container">
+							<header class="major">
+								<h2 id="research-heading">Research</h2>
+							</header>
+
+<p>Distant galaxies reach us as light. Measuring that light alone is difficult and requires
+advanced optics. Turning those pinpricks of light into a mass, an age, and a formation
+history is an even harder part — and doing it better and better continually overturns what
+we thought we knew. That work is being rapidly accelerated and deepened by our group&rsquo;s use
+of GPUs and modern machine learning, which have accelerated inference pipelines by
+~2 million in the past half-decade.</p>
+<p>It&rsquo;s a particularly exciting time to be working on this, when JWST keeps finding things
+that should not exist. Our group builds the models that decide whether they are real.</p>
+<h3>How and When Galaxies Form Their Stars</h3>
+<p>Galaxies are star factories — they turn gas into stars. They do not work at a steady rate,
+however, and pretending otherwise can bias almost everything else you infer about them.
+Young stars outshine old ones by factors of tens of thousands, so a recent burst can hide
+the bulk of a galaxy&rsquo;s stellar mass — the &ldquo;outshining&rdquo; problem.</p>
+<p>With <strong>Bingjie Wang</strong> we built
+<a href="https://doi.org/10.3847/1538-4357/adddb8">population models for star formation timescales</a>
+as a first step at solving it, after showing how much the answers move once you take
+<a href="https://doi.org/10.3847/1538-4357/ad187c">burstiness, the initial mass function and nebular physics seriously as unknowns</a>
+rather than as fixed assumptions. <strong>Emilie Burnham</strong> has since developed a
+<a href="https://doi.org/10.3847/1538-4357/ae562d">forward model that infers how bursty a whole galaxy population is</a>,
+rather than fitting galaxies one at a time and hoping the errors cancel.</p>
+<p>This continues a longer thread. Our
+<a href="https://doi.org/10.3847/1538-4357/ab7e27">census of the 0.2 &lt; z &lt; 3 universe</a> (covering
+most of cosmic time!) rebuilt the stellar mass function and
+<a href="https://doi.org/10.3847/1538-4357/ac887d">star-forming sequence</a> from flexible models, and
+found a universe that formed its stars earlier and more calmly than the standard picture
+implied. We&rsquo;re working to extend this coherence throughout all of cosmic time.</p>
+<h3>The Machinery</h3>
+<p>None of the above is possible without the tools, and building them is a large part of what
+the group does. <a href="https://github.com/bd-j/prospector"><em>Prospector</em></a>, developed with Charlie
+Conroy and Ben Johnson, fits stars, gas, dust and black holes to galaxy photometry and
+spectra within a single Bayesian framework.</p>
+<p>The bottleneck was never the physics but instead our implementation of it on silicon: a
+careful fit could take days on a single core. So we have been replacing the expensive parts
+with learned approximations. <a href="https://doi.org/10.3847/2041-8213/ace361">SBI++</a> brought
+simulation-based inference to astronomical data with its awkward realities — missing bands,
+wildly varying uncertainties. <strong>Yijia Li</strong> built
+<a href="https://github.com/yi-jia-li/cue"><code>cue</code></a>, a
+<a href="https://doi.org/10.3847/1538-4357/adcab4">neural emulator for nebular emission</a> that frees
+line modelling from a handful of pre-computed grids. <strong>Elijah Mathews</strong> and
+<strong>Emilie Burnham</strong> work on high-dimensional emulators for both photometry and spectra of
+both resolved and unresolved stellar populations, and <strong>Lishan Shi</strong> is applying ultra-fast
+neural posterior estimators to survey-scale data.</p>
+<p>The practical result has not been incremental but instead transformational: inference that
+once ran overnight per galaxy now runs in a fraction of a second. This unlocks new types of
+enormously detailed investigations (hundreds or thousands of parameters per galaxy) and new
+scales of survey science.</p>
+<figure class="figure">
+	<a href="https://doi.org/10.3847/1538-4357/aa5ffe" class="image"><img src="images/animation.gif" alt="The Prospector model being fitted to a galaxy&#39;s observed photometry" /></a>
+	<figcaption><em>Prospector</em> fitting a galaxy&rsquo;s spectral energy distribution to broadband photometry</figcaption>
+</figure>
+<h3>Little Red Dots and the Early Universe</h3>
+<p>The most confusing objects JWST has found are the <em>little red dots</em>: tiny, intensely red
+points of light that mostly live in the first billion years. Originally interpreted as
+ordinary galaxies, they imply stellar masses large enough to strain the cosmological
+model — but that turned out to be the wrong angle.</p>
+<p>Working with <strong>Bingjie Wang</strong> (now a Hubble Fellow at Princeton) and our fantastic
+collaborators in the UNCOVER/RUBIES teams, we have argued that they are something stranger.
+Their ionizing spectra
+<a href="https://arxiv.org/abs/2508.18358">resemble massive stars rather than the hard radiation expected from an accreting black
+hole</a>, and our most recent work finds
+<a href="https://arxiv.org/abs/2602.06024">water absorption, the signature of genuinely cool gas</a>.
+Together with colleagues at the Max Planck Institute for Astronomy, that points toward a
+<em>black hole star</em>: a supermassive black hole feeding so hard that it wraps itself in a
+dense, cool envelope and shines like a stellar atmosphere.</p>
+<p>The same modelling underpins our JWST survey work — the
+<a href="https://doi.org/10.3847/1538-4365/ad0846">UNCOVER catalog</a> of galaxies behind Abell 2744,
+and <a href="https://doi.org/10.3847/2041-8213/ad55f7">RUBIES</a>, which turned up massive galaxies
+with extended formation histories at redshift 7–8. <strong>Nikko Cleri</strong>, <strong>Jakob Helton</strong> and
+<strong>Agrim Gupta</strong> are pushing on their mysterious ionizing sources, the most distant galaxies
+known, and the earliest quiescent systems.</p>
+<h3>What&#39;s Next</h3>
+<p>The coming surveys are large enough that per-galaxy fitting stops being an option. The
+<a href="https://pfs.ipmu.jp/">Prime Focus Spectrograph</a> will collect millions of galaxy spectra,
+and the interesting questions there are about populations: how bursty star formation is as
+a function of mass and epoch, how attenuation and the initial mass function vary, what the
+distributions look like rather than the individual draws.</p>
+<p>That is the direction the group is heading — inference fast enough to run on everything, and
+statistical models designed for populations from the outset rather than retrofitted onto
+stacks of individual fits. The future is bright, and near!</p>
+<h3>How I Got Here</h3>
+<p>I started my Ph.D in 2010 at Yale with <a href="https://www.pietervandokkum.com/">Pieter van Dokkum</a>,
+just as the first wide, deep, <em>representative</em> surveys of galaxies in the first few billion
+years — <a href="https://3dhst.research.yale.edu/">3D-HST</a> and
+<a href="https://archive.stsci.edu/prepds/candels/">CANDELS</a> — made it possible to write down how
+galaxies grow in a <a href="https://doi.org/10.1088/0004-637x/766/1/33">simple analytical model</a>.</p>
+<p>It did not work. Two independent measures of galaxy growth — the current star formation rate
+and the mass already locked into stars —
+<a href="https://doi.org/10.1088/0004-637X/798/2/115">disagreed by a factor of two</a>. The problem
+turned out to be the models used to convert observations into physical properties: not
+enough physics, assumptions that were not self-consistent, and statistics too crude for the
+weak constraints available. Fixing that became <em>Prospector-α</em>, built with Charlie Conroy and
+Ben Johnson, and applying it to ~60k galaxies from 3D-HST
+<a href="https://doi.org/10.3847/1538-4357/ab1d5a">brought the two measurements into agreement</a> —
+implying an older, more quiescent universe than anyone had assumed.</p>
+<p>Everything above is a continuation of that same argument: in galaxy evolution, the
+measurement is the science.</p>
+<figure class="figure">
+	<a href="https://doi.org/10.3847/1538-4357/ab1d5a" class="image"><img src="images/delta_sfrd.png" alt="A revised cosmic star formation rate density implying an older, more quiescent Universe" /></a>
+	<figcaption>2019: a new consensus in the older, more quiescent Universe inferred by <em>Prospector-α</em></figcaption>
+</figure>
+						</div>
+					</section>
 					<section id="outreach" aria-labelledby="outreach-heading">
 						<div class="container">
 							<header class="major">
@@ -278,106 +393,6 @@ of fun!).</p>
 		</div>
 	</article>
 </div>						</div>
-					</section>
-					<section id="research" aria-labelledby="research-heading">
-						<div class="container">
-							<header class="major">
-								<h2 id="research-heading">Research</h2>
-							</header>
-
-<p>Galaxies reach us as light. Turning that light into a mass, an age, and a history is the
-hard part — and doing it properly keeps overturning what we thought we knew. That work is
-being rapidly accelerated and deepened by our group&rsquo;s use of GPUs and modern machine
-learning, which have taken inference problems that used to run for weeks and made them
-routine.</p>
-<p>JWST keeps finding things that should not exist. Our group builds the models that decide
-whether they are real.</p>
-<h3>Little Red Dots and the Early Universe</h3>
-<p>The most confusing objects JWST has found are the <em>little red dots</em>: tiny, intensely red
-points of light in the first billion years. Read as ordinary galaxies, they imply stellar
-masses large enough to strain the cosmological model — which is exactly the kind of claim
-that deserves a hard look at the modelling behind it.</p>
-<p>Working with <strong>Bingjie Wang</strong> (now a Hubble Fellow at Princeton), we have argued that they
-are something stranger. Their ionizing spectra
-<a href="https://arxiv.org/abs/2508.18358">resemble massive stars rather than the hard radiation expected from an accreting black
-hole</a>, and our most recent work finds
-<a href="https://arxiv.org/abs/2602.06024">water absorption, the signature of genuinely cool gas</a>.
-Together with colleagues at the Max Planck Institute for Astronomy, that points toward a
-<em>black hole star</em>: a supermassive black hole feeding so hard that it wraps itself in a
-dense, cool envelope and shines like a stellar atmosphere.</p>
-<p>The same modelling underpins our JWST survey work — the
-<a href="https://doi.org/10.3847/1538-4365/ad0846">UNCOVER catalog</a> of galaxies behind Abell 2744,
-and <a href="https://doi.org/10.3847/2041-8213/ad55f7">RUBIES</a>, which turned up massive galaxies
-with extended formation histories at redshift 7–8. <strong>Nikko Cleri</strong>, <strong>Jakob Helton</strong> and
-<strong>Agrim Gupta</strong> are pushing on the ionizing sources, the most distant galaxies known, and
-the earliest quiescent systems.</p>
-<h3>How Galaxies Actually Form Their Stars</h3>
-<p>Galaxies do not form stars at a steady rate, and pretending otherwise quietly corrupts
-almost everything else you infer about them. Young stars outshine old ones, so a recent
-burst can hide the bulk of a galaxy&rsquo;s stellar mass — the <em>outshining</em> problem.</p>
-<p>With <strong>Bingjie Wang</strong> we built
-<a href="https://doi.org/10.3847/1538-4357/adddb8">population models for star formation timescales</a>
-as a first step at solving it, after showing how much the answers move once you take
-<a href="https://doi.org/10.3847/1538-4357/ad187c">burstiness, the initial mass function and nebular physics seriously as unknowns</a>
-rather than as fixed assumptions. <strong>Emilie Burnham</strong> has since developed a
-<a href="https://doi.org/10.3847/1538-4357/ae562d">forward model that infers how bursty a whole galaxy population is</a>,
-rather than fitting galaxies one at a time and hoping the errors cancel.</p>
-<p>This continues a longer thread. Our
-<a href="https://doi.org/10.3847/1538-4357/ab7e27">census of the 0.2 &lt; z &lt; 3 universe</a> rebuilt the
-stellar mass function and
-<a href="https://doi.org/10.3847/1538-4357/ac887d">star-forming sequence</a> from flexible models, and
-found a universe that formed its stars earlier and more calmly than the standard picture
-implied.</p>
-<h3>The Machinery</h3>
-<p>None of the above is possible without the tools, and building them is a large part of what
-the group does. <a href="https://github.com/bd-j/prospector"><em>Prospector</em></a>, developed with Charlie
-Conroy and Ben Johnson, fits stars, gas, dust and black holes to galaxy photometry and
-spectra within a single Bayesian framework.</p>
-<p>The bottleneck was never the physics but the cost: a careful fit could take days. So we
-have been replacing the expensive parts with learned approximations.
-<a href="https://doi.org/10.3847/2041-8213/ace361">SBI++</a> brought simulation-based inference to
-astronomical data with its awkward realities — missing bands, wildly varying uncertainties.
-<strong>Yijia Li</strong> built <a href="https://github.com/yi-jia-li/cue"><code>cue</code></a>, a
-<a href="https://doi.org/10.3847/1538-4357/adcab4">neural emulator for nebular emission</a> that frees
-line modelling from a handful of pre-computed grids. <strong>Elijah Mathews</strong> works on
-high-dimensional emulators for resolved and unresolved stellar populations, and
-<strong>Lishan Shi</strong> is applying ultra-fast neural posterior estimators to survey-scale data.</p>
-<p>The practical result is a change of kind, not degree: inference that once ran overnight per
-galaxy now runs in a fraction of a second, which is what makes the next section possible.</p>
-<figure class="figure">
-	<a href="https://doi.org/10.3847/1538-4357/aa5ffe" class="image"><img src="images/animation.gif" alt="The Prospector model being fitted to a galaxy&#39;s observed photometry" /></a>
-	<figcaption><em>Prospector</em> fitting a galaxy&rsquo;s spectral energy distribution to broadband photometry</figcaption>
-</figure>
-<h3>What&#39;s Next</h3>
-<p>The coming surveys are large enough that per-galaxy fitting stops being an option. The
-<a href="https://pfs.ipmu.jp/">Prime Focus Spectrograph</a> will collect millions of galaxy spectra,
-and the interesting questions there are about populations: how bursty star formation is as
-a function of mass and epoch, how attenuation and the initial mass function vary, what the
-distributions look like rather than the individual draws.</p>
-<p>That is the direction the group is heading — inference fast enough to run on everything, and
-statistical models designed for populations from the outset rather than retrofitted onto
-stacks of individual fits.</p>
-<h3>How I Got Here</h3>
-<p>I started my Ph.D in 2010 at Yale with <a href="https://www.pietervandokkum.com/">Pieter van Dokkum</a>,
-just as the first wide, deep, mass-selected surveys of galaxy evolution —
-<a href="https://3dhst.research.yale.edu/">3D-HST</a> and <a href="https://archive.stsci.edu/prepds/candels/">CANDELS</a> — made
-it possible to write down how galaxies grow in a
-<a href="https://doi.org/10.1088/0004-637x/766/1/33">simple analytical model</a>.</p>
-<p>It did not work. Two independent measures of galaxy growth — the current star formation rate
-and the mass already locked into stars —
-<a href="https://doi.org/10.1088/0004-637X/798/2/115">disagreed by a factor of two</a>. The problem
-turned out to be the models used to convert observations into physical properties: not
-enough physics, assumptions that were not self-consistent, and statistics too crude for the
-weak constraints available. Fixing that became <em>Prospector-α</em>, built with Charlie Conroy and
-Ben Johnson, and applying it to 58,461 galaxies from 3D-HST
-<a href="https://doi.org/10.3847/1538-4357/ab1d5a">brought the two measurements into agreement</a> —
-implying an older, more quiescent universe than anyone had assumed.</p>
-<p>Everything above is a continuation of that same argument: the measurement is the science.</p>
-<figure class="figure">
-	<a href="https://doi.org/10.3847/1538-4357/ab1d5a" class="image"><img src="images/delta_sfrd.png" alt="A revised cosmic star formation rate density implying an older, more quiescent Universe" /></a>
-	<figcaption>2019: a new consensus in the older, more quiescent Universe inferred by <em>Prospector-α</em></figcaption>
-</figure>
-						</div>
 					</section>
 					<section id="publications" aria-labelledby="publications-heading">
 						<div class="container">

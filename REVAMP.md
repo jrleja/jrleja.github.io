@@ -10,6 +10,9 @@ every session.
 ## Status
 
 - **Next session:** 11 — Talks & Media (needs the Griffith Observatory details)
+- **Research text is Joel's own rewrite** as of 2026-08-25; pillar order is How and When
+  Galaxies Form Their Stars → The Machinery → Little Red Dots. Outreach still needs a
+  rework, and three figures are outstanding (the build prints them).
 - **Live site:** current, including the Aug 2026 press release
 - **Last updated:** 2026-08-25
 

@@ -17,11 +17,13 @@
   title: Hidden stars suggest that distant galaxies are more massive than they appear
   url: https://www.psu.edu/news/research/story/hidden-stars-suggest-distant-galaxies-are-more-massive-they-appear
   outlet: PSU/Leiden Release
+  # Only Science Daily picked up the Penn State release; the rest ran Leiden's, so
+  # it leads. Checked 2026-08-25 by grepping each page for "Penn State" and "Leja".
   coverage:
-    - name: Space.com
-      url: https://www.space.com/astronomy/galaxies/james-webb-space-telescope-finds-hidden-stars-among-the-universes-most-ancient-galaxies
     - name: Science Daily
       url: https://www.sciencedaily.com/releases/2026/08/260822015141.htm
+    - name: Space.com
+      url: https://www.space.com/astronomy/galaxies/james-webb-space-telescope-finds-hidden-stars-among-the-universes-most-ancient-galaxies
     - name: Universe Today
       url: https://www.universetoday.com/articles/whoa-the-jwsts-ancient-galaxies-are-much-more-massive-than-thought
     - name: Astronomy Now
