@@ -62,10 +62,31 @@
 # --- Science talks ----------------------------------------------------------------
 
 - group: Selected Science Talks
+  title: Astrophysics Colloquium
+  venue: UCLA
+  note: invited
+  date: "2026"
+
+- group: Selected Science Talks
+  title: MPE Seminar
+  venue: Max Planck Institute for Extraterrestrial Physics, Garching
+  note: invited
+  date: "2026"
+
+- group: Selected Science Talks
+  title: Heidelberg Joint Astronomical Colloquium
+  venue: Heidelberg
+  note: invited
+  date: "2026"
+
+- group: Selected Science Talks
   title: "Commission J1: Galaxy Spectral Energy Distributions"
   venue: International Astronomical Union
   note: invited
   date: "2026"
+  # Recording of the May 2026 J1 seminar, "Again! - but faster, better, and with more
+  # physics", posted by UFRGS (oEmbed title confirmed 2026-12-10).
+  url: https://www.youtube.com/watch?v=2TPPMJ7qPME
 
 - group: Selected Science Talks
   title: Physics & Astronomy Colloquium
