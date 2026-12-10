@@ -10,6 +10,28 @@
 {{ section.body|safe }}
 {% endif %}
 
+{# Featured talks: splash cards linking to recordings. Wired by adding
+   `featured: talks-featured.yml` to the section's sources in site.yml; with no such
+   source this block renders nothing. Fields: kicker, title, venue, date, url, image,
+   alt. One card spans the column; two or more sit side by side. #}
+{% if section.get('featured') %}
+<div class="featured-talks count-{{ section.featured|length }}">
+	{% for f in section.featured %}
+	<a class="talk-card" href="{{ f.url }}">
+		<span class="talk-card-media">
+			<img src="{{ f.image }}" alt="{{ f.get('alt', '') }}" />
+			<span class="play" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="rgba(0,0,0,0.55)"/><path d="M26 20 46 32 26 44Z" fill="#fff"/></svg></span>
+		</span>
+		<span class="talk-card-body">
+			{% if f.get('kicker') %}<span class="talk-card-kicker">{{ f.kicker }}</span>{% endif %}
+			<span class="talk-card-title">{{ f.title }}</span>
+			<span class="talk-card-meta">{{ f.venue }}{% if f.get('date') %} &middot; {{ f.date }}{% endif %}</span>
+		</span>
+	</a>
+	{% endfor %}
+</div>
+{% endif %}
+
 {% set groups = [] %}
 {% for e in section.entries %}{% if e.group not in groups %}{% set _ = groups.append(e.group) %}{% endif %}{% endfor %}
 

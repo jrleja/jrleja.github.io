@@ -17,6 +17,22 @@ every session.
 - **Live site:** current as of 2026-12-10
 - **Last updated:** 2026-12-10
 
+**Pending — featured talk cards (2026-12-10).** `talks.html` and `site.css` carry a
+splash-card component that renders nothing until `featured: talks-featured.yml` is added
+to the Talks section's sources in `site.yml`. Joel wants to compare *Griffith alone* vs
+*Griffith + Heidelberg* before choosing. Blockers:
+
+- **Images:** neither video's YouTube thumbnail shows Joel (Griffith's is a series card,
+  the J1 one a title slide). Frames of him speaking need either `yt-dlp` — attempted in a
+  scratch venv and **blocked by the auto-mode permission classifier** — or screenshots
+  from Joel.
+- **Griffith timestamp:** Joel says ~42–45 min; unverified. YouTube served no description
+  or chapters to the fetcher, and captions also need `yt-dlp`.
+- **Heidelberg recording:** none found. The HJAC channel (youtube.com/user/
+  AstronomyHeidelberg) could not be listed without `yt-dlp`. If none exists, either drop
+  the play icon and link the HJAC page, or link the J1 recording of the same talk
+  (youtube.com/watch?v=2TPPMJ7qPME).
+
 **Session 11 — done (2026-12-10).** New **Talks** section between Outreach and
 Publications: *Public Lectures* (Griffith first) and *Selected Science Talks* from 2023
 on, with the CV linked for the rest. Built from CV.tex plus the Griffith talk, which was
