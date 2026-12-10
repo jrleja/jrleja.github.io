@@ -509,6 +509,11 @@ ul.talks li {
 	margin: 0;
 }
 
+ul.talks .what {
+	flex: 1;
+	min-width: 0;
+}
+
 ul.talks .date {
 	flex: none;
 	color: var(--fg-dim);

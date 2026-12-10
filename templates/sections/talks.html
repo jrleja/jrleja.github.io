@@ -1,19 +1,25 @@
-{# Talks and media from content/talks.yml. Entries are grouped by `group:` so
-   public lectures, invited science talks, and media can share one section without
-   the template knowing their names. Within a group, order follows the file. #}
+{# Talks from content/talks.yml, grouped by each entry's `group:`.
+   Groups appear in the order they first occur in the file -- not alphabetically,
+   which is what Jinja's groupby filter would do -- and entries keep file order
+   within a group.
+
+   Each row is two flex items: what/where on the left, the date on the right. The
+   left side is wrapped in one span so that its separate text nodes (title, venue,
+   note) don't each become a flex item and get spread across the row. #}
 {% if section.body %}
 {{ section.body|safe }}
 {% endif %}
 
-{% for group, items in section.entries|groupby('group') %}
+{% set groups = [] %}
+{% for e in section.entries %}{% if e.group not in groups %}{% set _ = groups.append(e.group) %}{% endif %}{% endfor %}
+
+{% for group in groups %}
 <h3>{{ group }}</h3>
 <ul class="talks">
-	{% for item in items %}
+	{% for item in section.entries if item.group == group %}
 	<li>
-		{% if item.get('url') %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}
-		{% if item.get('venue') %} &mdash; {{ item.venue }}{% endif %}
-		{% if item.get('note') %} <i>({{ item.note }})</i>{% endif %}
-		{% if item.get('date') %} <span class="date">{{ item.date }}</span>{% endif %}
+		<span class="what">{% if item.get('url') %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}{% if item.get('venue') %} &mdash; {{ item.venue }}{% endif %}{% if item.get('note') %} <i>({{ item.note }})</i>{% endif %}</span>
+		{% if item.get('date') %}<span class="date">{{ item.date }}</span>{% endif %}
 	</li>
 	{% endfor %}
 </ul>

@@ -93,6 +93,14 @@ sections:
       body: outreach.md
       entries: outreach
 
+  - id: talks
+    label: Talks
+    title: Talks
+    template: talks
+    sources:
+      body: talks.md
+      entries: talks.yml
+
   - id: publications
     label: Publications
     title: Selected Publications

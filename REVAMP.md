@@ -9,12 +9,34 @@ every session.
 
 ## Status
 
-- **Next session:** 11 — Talks & Media (needs the Griffith Observatory details)
+- **Next session:** 14 — join the group; or the Outreach rework; or figures, whenever
+  Joel sends them. Then 15–16 (link check, final pass).
 - **Research text is Joel's own rewrite** as of 2026-08-25; pillar order is How and When
   Galaxies Form Their Stars → The Machinery → Little Red Dots. Outreach still needs a
   rework, and three figures are outstanding (the build prints them).
-- **Live site:** current, including the Aug 2026 press release
-- **Last updated:** 2026-08-25
+- **Live site:** current as of 2026-12-10
+- **Last updated:** 2026-12-10
+
+**Session 11 — done (2026-12-10).** New **Talks** section between Outreach and
+Publications: *Public Lectures* (Griffith first) and *Selected Science Talks* from 2023
+on, with the CV linked for the rest. Built from CV.tex plus the Griffith talk, which was
+found on the web rather than supplied: *All Space Considered*, 16 Jul 2026, linked to the
+recording on the official Griffith Observatory YouTube channel (title and channel
+confirmed via oEmbed). Media stayed in Press, so the section is just "Talks".
+
+`talks.html` had two latent bugs, fixed before first use: Jinja's `groupby` orders
+groups alphabetically, not as written; and each row's flex layout would have spread the
+title, venue and note text nodes across the line. The four 2023 colloquia are folded
+into one row.
+
+Also added **Ieva Evaltaite**, graduate student (NeV at cosmic noon in Roman data).
+
+**Overlap to resolve in the Outreach rework:** the Ashtekar lecture now appears both as
+an Outreach feature block and as a row under Public Lectures.
+
+**For the CV project (not done here, by agreement):** CV.tex is missing the Griffith
+talk, Ieva Evaltaite and Olivia Curtis, and has two typos the site corrects —
+*Ashketar* → Ashtekar, *Carnegie Melon* → Mellon.
 
 **Sessions 9–10 — done. Research is rewritten.** Framing C (three pillars) with the
 methods sentence as the lead and the JWST sentence kept but in the group's voice.

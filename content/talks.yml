@@ -1,0 +1,157 @@
+# Talks, rendered by templates/sections/talks.html.
+#
+#   group  heading to file the talk under; groups appear in the order they first occur
+#   title  talk title or event name; linked when `url` is given
+#   venue  host or institution
+#   note   e.g. invited, keynote, attendance (optional)
+#   date   displayed verbatim on the right
+#
+# From ~/Dropbox/CV/CV.tex (MENTORING & OUTREACH and SELECTED SCIENCE TALKS), plus the
+# Griffith Observatory talk, which is not in the CV. Science talks start at 2023; the
+# CV holds the rest.
+
+# --- Public lectures --------------------------------------------------------------
+
+- group: Public Lectures
+  title: All Space Considered
+  venue: Griffith Observatory, Los Angeles
+  note: guest segment on JWST and the little red dots, livestreamed
+  date: Jul 2026
+  # Official Griffith Observatory channel, title "ALL SPACE CONSIDERED | JULY 2026".
+  url: https://www.youtube.com/watch?v=W49e3MSsg14
+
+- group: Public Lectures
+  title: "“Surprises at the Dawn of Time from JWST”"
+  venue: Centre County Observers
+  date: Feb 2026
+
+- group: Public Lectures
+  title: "“Surprises at the Dawn of Time from JWST”"
+  venue: Foxdale Village
+  date: Oct 2025
+
+- group: Public Lectures
+  title: "“Little Red Dots: Beyond the Milky Way”"
+  venue: public webinar
+  note: ~110 attendees
+  date: Jun 2025
+
+- group: Public Lectures
+  title: Public talk
+  venue: Chester County Astronomical Society
+  date: Jan 2025
+
+- group: Public Lectures
+  title: "“Surprises at the Dawn of Time from James Webb”"
+  venue: Ashtekar Frontiers of Science Lecture, Penn State
+  note: ~200 attendees
+  date: Feb 2024
+  url: https://science.psu.edu/frontiers/joel-leja-michael-eracleous
+
+- group: Public Lectures
+  title: Stars & Scientists
+  venue: Penn State
+  note: ~120 attendees
+  date: Oct 2023
+
+- group: Public Lectures
+  title: NASA / Webb Community Subject Matter Expert
+  venue: STEM community events across central Pennsylvania
+  date: 2021–2024
+
+# --- Science talks ----------------------------------------------------------------
+
+- group: Selected Science Talks
+  title: "Commission J1: Galaxy Spectral Energy Distributions"
+  venue: International Astronomical Union
+  note: invited
+  date: "2026"
+
+- group: Selected Science Talks
+  title: Physics & Astronomy Colloquium
+  venue: University of Kentucky
+  note: invited
+  date: "2026"
+
+- group: Selected Science Talks
+  title: Workshop on Neural Simulation-Based Inference
+  venue: Carnegie Mellon University
+  note: invited keynote
+  date: "2025"
+
+- group: Selected Science Talks
+  title: Astronomy Joint Colloquium
+  venue: STScI / Johns Hopkins University
+  note: invited
+  date: "2025"
+
+- group: Selected Science Talks
+  title: JWST at the Gates of Cosmic Dawn
+  venue: Space Telescope Science Institute
+  note: invited
+  date: "2025"
+
+- group: Selected Science Talks
+  title: Statistical Methods in Physical Sciences Colloquium
+  venue: Carnegie Mellon University
+  note: invited
+  date: "2025"
+
+- group: Selected Science Talks
+  title: Physics & Astronomy Colloquium
+  venue: University of Tennessee, Knoxville
+  note: invited
+  date: "2025"
+
+- group: Selected Science Talks
+  title: HEP-Astro Seminar
+  venue: University of Michigan
+  note: invited
+  date: "2025"
+
+- group: Selected Science Talks
+  title: Astrophysics Seminar
+  venue: Northwestern University / CIERA
+  note: invited
+  date: "2024"
+
+- group: Selected Science Talks
+  title: "IAU Symposium 391: The First Chapters of Our Cosmic History with JWST"
+  venue: South Africa
+  note: invited review
+  date: "2024"
+
+- group: Selected Science Talks
+  title: "Lurking Lions: Hidden Challenges to Solving Galaxy Formation"
+  venue: South Africa
+  note: contributed
+  date: "2024"
+
+- group: Selected Science Talks
+  title: Future of JWST
+  venue: American Physical Society, Sacramento
+  note: invited review
+  date: "2024"
+
+- group: Selected Science Talks
+  title: "New Evolution of Multi-Messenger Astrophysics: Galaxies Panel"
+  venue: Penn State
+  note: invited
+  date: "2023"
+
+- group: Selected Science Talks
+  title: "Astronomers Speak Statistics, Joint Statistical Meetings"
+  venue: Toronto
+  note: invited
+  date: "2023"
+
+- group: Selected Science Talks
+  title: Galaxy Transformation Across Time & Space
+  venue: Australian National University
+  note: invited review
+  date: "2023"
+
+- group: Selected Science Talks
+  title: Astronomy Colloquia
+  venue: Yale, UC Berkeley, University of Washington, UC Davis
+  date: "2023"
